@@ -1,0 +1,17 @@
+{
+  "version": "0.7.1",
+  "published": "2026-12-16T16:20:00Z",
+  "notes": "- Active Transfers (was Screens): the full CPL title stays put across files, one progress bar per DCP.\n- Idle screens disappear after 30 seconds.\n- Players checking reels no longer show as \"stopped receiving\" or count as failed.\n- Needs attention only after 5 minutes; Stalled only after 3 minutes.\n- Fast lane: the end of each reel is fetched from the DCDC at once, so players don't sit at 0%.\n- Check for updates and an Uninstall icon.",
+  "files": {
+    "windows-amd64": {
+      "path": "0.7.1/cinemabridge.exe",
+      "sha256": "ddc3786f53a12f9cd75e953b7c96a291c4b14d456ecdc71ff1d88048d0923272",
+      "size": 8116736
+    },
+    "linux-amd64": {
+      "path": "0.7.1/cinemabridge-linux-amd64",
+      "sha256": "9e871b27e2bdd8fd04090b33d69d11583150ecc69f66f11ddebf54d5b9ad5a69",
+      "size": 7934244
+    }
+  }
+}
