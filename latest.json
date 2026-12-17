@@ -1,17 +1,17 @@
 {
-  "version": "0.7.2",
-  "published": "2026-12-17T02:20:00Z",
-  "notes": "- Fast lane: as soon as a fast lane is set up, Cinema Bridge fetches the end of every reel from the DCDC over one connection that stays open. The player checks those ends before an ingest, so it no longer freezes waiting on the DCDC.\n- The fetched ends are kept in Cinema Bridge's own folder, not inside the reels, and are checked against the finished reels.",
+  "version": "0.7.3",
+  "published": "2026-12-17T03:50:00Z",
+  "notes": "- Fast lane: Cinema Bridge now also fetches the start of every file from the DCDC right away, not only the end. The player checks both when you pick the title, so it no longer freezes for about 90 seconds on each reel the DCDC hasn't sent yet.",
   "files": {
     "windows-amd64": {
-      "path": "0.7.2/cinemabridge.exe",
-      "sha256": "00fa6096e08e7f179194d84a34a9206c1a7a90bc845b381bec6ff600dd447baa",
-      "size": 8128000
+      "path": "0.7.3/cinemabridge.exe",
+      "sha256": "8b5e1d944a2e40b850521b8670685b0bef221159bf7512a241c81810fb785a07",
+      "size": 8135680
     },
     "linux-amd64": {
-      "path": "0.7.2/cinemabridge-linux-amd64",
-      "sha256": "f56af4f98f0c4f81ccbce4994876886d73fa0e19f0a67e9a8f3c2f99d9c5d02d",
-      "size": 7942436
+      "path": "0.7.3/cinemabridge-linux-amd64",
+      "sha256": "37f85d062a280ab6bf35827f683182bc54d2d3601b2fb72cecc2ef11e179b409",
+      "size": 7950628
     }
   }
 }
